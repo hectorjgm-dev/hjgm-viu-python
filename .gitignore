@@ -1,0 +1,21 @@
+# Archivos temporales de Python
+__pycache__/
+*.pyc
+
+# Archivos temporales de Jupyter
+.ipynb_checkpoints/
+
+# Configuracion local
+.vscode/
+.env
+.venv/
+
+# Enunciado del trabajo final
+/Trabajo_final_enunciado.pdf
+
+# Datos originales: exclusion provisional
+/datos/
+
+# Archivos temporales de Windows
+Thumbs.db
+desktop.ini
