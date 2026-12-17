@@ -13,9 +13,6 @@ __pycache__/
 # Enunciado del trabajo final
 /Trabajo_final_enunciado.pdf
 
-# Datos originales: exclusion provisional
-/datos/
-
 # Archivos temporales de Windows
 Thumbs.db
 desktop.ini
