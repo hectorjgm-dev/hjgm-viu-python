@@ -43,6 +43,12 @@ Principales librerías utilizadas: Pandas, NumPy, Matplotlib, yfinance, Requests
 
 Los ejercicios 2 y 5 requieren conexión a Internet. El ejercicio 2 solicita al usuario dos tickers durante su ejecución.
 
+Si las librerías necesarias no están instaladas, ejecutar desde la terminal:
+
+```bash
+python -m pip install -r requirements.txt
+```
+
 ## 5. Consideraciones
 
 - Se han respetado los periodos y las definiciones establecidos en el enunciado.
